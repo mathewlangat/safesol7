@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safesol | Request a Quote</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>Safesol</h1>
+                <p>Cleaning Solutions</p>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="quotation.html" class="active">Quotation</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 class="animate-fade-up">Request a Quote</h1>
+                <p class="animate-fade-up delay-1">Tell us about your cleaning needs and we'll get back to you within 24 hours</p>
+            </div>
+        </section>
+
+        <section class="quotation-section">
+            <div class="container">
+                <div class="quotation-grid">
+                    <div class="quotation-form-container animate-on-scroll">
+                        <form id="quotationForm" class="quotation-form">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="service">Service Interested In</label>
+                                <select id="service" name="service">
+                                    <option value="">Select a service</option>
+                                    <option value="residential">Residential Cleaning</option>
+                                    <option value="office">Office/Commercial Cleaning</option>
+                                    <option value="industrial">Industrial Cleaning</option>
+                                    <option value="carpet">Carpet & Upholstery</option>
+                                    <option value="windows">Window Cleaning</option>
+                                    <option value="disinfection">Disinfection Services</option>
+                                    <option value="products">Cleaning Products</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Your Message / Questions *</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Please describe what you need, including any specific requirements, location, and preferred schedule..." required></textarea>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="preferredContact">Preferred Contact Method</label>
+                                <div class="radio-group">
+                                    <label>
+                                        <input type="radio" name="preferredContact" value="phone"> Phone Call
+                                    </label>
+                                    <label>
+                                        <input type="radio" name="preferredContact" value="whatsapp"> WhatsApp
+                                    </label>
+                                    <label>
+                                        <input type="radio" name="preferredContact" value="email"> Email
+                                    </label>
+                                </div>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-submit">Send
+                                                    </button>
+                </form>
+            </div>
+            <div class="quotation-info animate-on-scroll delay-1">
+                <h3>Why Choose Safesol?</h3>
+                <ul>
+                    <li><i class="fas fa-check-circle"></i> Free consultation</li>
+                    <li><i class="fas fa-check-circle"></i> Same-day response</li>
+                    <li><i class="fas fa-check-circle"></i> Professional & insured staff</li>
+                    <li><i class="fas fa-check-circle"></i> Eco-friendly products</li>
+                    <li><i class="fas fa-check-circle"></i> Competitive pricing</li>
+                </ul>
+                <div style="margin-top: 2rem;">
+                    <h4>Contact Directly</h4>
+                    <p><i class="fas fa-phone"></i> 0723457235</p>
+                    <p><i class="fas fa-envelope"></i> info@safesol.co.ke</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Safesol</h3>
+                <p>Your trusted partner for professional cleaning solutions in Kenya.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="quotation.html">Quotation</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p><i class="fas fa-phone"></i> 0723457235</p>
+                <p><i class="fas fa-envelope"></i> info@safesol.co.ke</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Safesol Cleaning Solutions. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
